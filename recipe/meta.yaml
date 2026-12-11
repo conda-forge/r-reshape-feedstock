@@ -3,7 +3,7 @@
 
 package:
   name: r-reshape
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 35ef6e8956520279f44d538c613ff9605bc594fed46133200d61937828fc6b64
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
